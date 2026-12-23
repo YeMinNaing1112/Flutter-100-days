@@ -9,7 +9,7 @@ tags: [in-the-circle, ui-ux]
 2. Use one Sign Up / Sign In screen with email and password, password recovery and Google as the only social provider.
 3. Email registration uses a verification link. Offer recheck, resend and change email. Google users skip this step.
 4. Require a display name once. Carry it over from registration. Photo and introduction are optional.
-5. Start in Solo Mode. Show one full-width progress card and the personal task list. Partner and Our Goals stay accessible with an invitation prompt inside each tab. No forced invitation.
+5. Start in Solo Mode. Show the personal task list without a mood picker. Offer inline entry for the first task. Partner and Our Goals stay accessible with an invitation prompt inside each tab. No forced invitation.
 
 Invite by shareable link. Explain before acceptance that connected partners can see all tasks. Either partner can disconnect.
 
@@ -39,3 +39,9 @@ The avatar opens this page. Distinguish the connection date from the couple’s 
 
 Edit personal information. My Circle links to Partner Profile and saved recordings. In Solo Mode offer Connect with Partner and hide partner-specific controls. Preferences contain notifications, appearance and language. Keep email, password and account deletion under account settings. Separate sign out from support, feedback and privacy. Emotion controls live only on My Day.
 
+
+## Solo Mode
+
+![First task in Solo Mode](assets/solo.png)
+
+Keep the checklist prominent. Choosing Partner or Our Goals offers a way to connect without interrupting daily work. See [entry, pending and disconnected states](MVP.md).

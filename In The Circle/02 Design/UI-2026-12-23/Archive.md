@@ -26,3 +26,9 @@ The original form was dense, the wizard added a step and the sheet felt cramped.
 
 ![Settings V1](assets/draft-settings.png)
 
+
+## Offline draft
+
+![Loading and earlier offline concept](assets/offline-draft.png)
+
+Use the loading layout as a reference only. The cached partner view is superseded. Hide partner data and shared goals until connectivity returns. Retain personal task editing and show pending sync.

@@ -3,7 +3,7 @@ tags: [in-the-circle, ui-ux]
 ---
 # Emotion status
 
-Open the picker from your own progress card. Mood is independent of completion. Show no status until selected. Only the selected emotion is shared. A partner can read its name and send encouragement.
+While connected, open the picker from your own progress card. Mood is independent of completion. Show no status until selected. Only the selected emotion is shared. A partner can read its name and send encouragement.
 
 ![Use the left picker only](assets/picker.png)
 
